@@ -1,0 +1,1 @@
+An application for me to get acquainted with the structure and syntax of Spring Boot, I still find it pretty daunting.
